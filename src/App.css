@@ -1,0 +1,18 @@
+body {
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #27292c;
+    color: white;
+    /* width: 100%; */
+    margin: auto;
+}
+
+input, select, textarea{
+  display: block;
+  margin-block: 15px;
+}
+
+input[type='radio'], input[type='checkbox']{
+  display: inline;
+}
+
